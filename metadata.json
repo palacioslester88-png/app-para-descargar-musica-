@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "Gestor y descargador de audio Hi-Res Lossless (FLAC/ALAC/MP3) con resolución automática de máxima calidad, cola concurrente y etiquetado completo de metadatos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sonora</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_queue">Cola</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_sources">Fuentes</string>
+    <string name="search_placeholder">Canción, artista, álbum o URL compatible…</string>
+    <string name="auto_max_quality">Máxima calidad siempre</string>
+    <string name="max_available_badge">MÁXIMA DISPONIBLE</string>
+</resources>
